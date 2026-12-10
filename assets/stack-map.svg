@@ -1,0 +1,164 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 820 800" width="820" height="800" role="img" aria-label="Technology map"><rect x="1" y="1" width="818" height="798" rx="14" fill="#0d1117" stroke="#30363d"/><text x="20" y="42" fill="#e6edf3" font-size="18" font-weight="700" font-family="system-ui,sans-serif">Stack map</text><circle cx="570" cy="37" r="4" fill="#8b949e"/><text x="580" y="42" fill="#8b949e" font-size="12" font-family="system-ui,sans-serif">used regularly</text><circle cx="700" cy="37" r="3.5" fill="none" stroke="#8b949e" stroke-width="1.5"/><text x="710" y="42" fill="#8b949e" font-size="12" font-family="system-ui,sans-serif">learning</text>
+<rect x="20" y="64" width="382" height="220" rx="10" fill="#161b22" stroke="#30363d"/>
+<rect x="20" y="74" width="4" height="22" rx="2" fill="#58a6ff"/>
+<text x="38" y="90" fill="#e6edf3" font-size="15" font-weight="600" font-family="system-ui,sans-serif">Platform &amp; Cloud</text>
+<rect x="36" y="104" width="117" height="26" rx="13" fill="#0d1117" stroke="#58a6ff" stroke-opacity="0.55"/>
+<circle cx="50" cy="117.0" r="4" fill="#58a6ff"/>
+<text x="62" y="121.5" fill="#c9d1d9" font-size="13" font-family='"SFMono-Regular", Menlo, Consolas, "Liberation Mono", monospace'>Kubernetes</text>
+<rect x="161" y="104" width="124" height="26" rx="13" fill="#0d1117" stroke="#58a6ff" stroke-opacity="0.55"/>
+<circle cx="175" cy="117.0" r="4" fill="#58a6ff"/>
+<text x="187" y="121.5" fill="#c9d1d9" font-size="13" font-family='"SFMono-Regular", Menlo, Consolas, "Liberation Mono", monospace'>Talos Linux</text>
+<rect x="36" y="138" width="140" height="26" rx="13" fill="#0d1117" stroke="#58a6ff" stroke-opacity="0.55"/>
+<circle cx="50" cy="151.0" r="4" fill="#58a6ff"/>
+<text x="62" y="155.5" fill="#c9d1d9" font-size="13" font-family='"SFMono-Regular", Menlo, Consolas, "Liberation Mono", monospace'>Cilium / eBPF</text>
+<rect x="184" y="138" width="69" height="26" rx="13" fill="#0d1117" stroke="#58a6ff" stroke-opacity="0.55"/>
+<circle cx="198" cy="151.0" r="4" fill="#58a6ff"/>
+<text x="210" y="155.5" fill="#c9d1d9" font-size="13" font-family='"SFMono-Regular", Menlo, Consolas, "Liberation Mono", monospace'>Helm</text>
+<rect x="36" y="172" width="196" height="26" rx="13" fill="#0d1117" stroke="#58a6ff" stroke-opacity="0.55"/>
+<circle cx="50" cy="185.0" r="4" fill="#58a6ff"/>
+<text x="62" y="189.5" fill="#c9d1d9" font-size="13" font-family='"SFMono-Regular", Menlo, Consolas, "Liberation Mono", monospace'>Terraform / OpenTofu</text>
+<rect x="240" y="172" width="93" height="26" rx="13" fill="#0d1117" stroke="#58a6ff" stroke-opacity="0.55"/>
+<circle cx="254" cy="185.0" r="4" fill="#58a6ff"/>
+<text x="266" y="189.5" fill="#c9d1d9" font-size="13" font-family='"SFMono-Regular", Menlo, Consolas, "Liberation Mono", monospace'>Proxmox</text>
+<rect x="36" y="206" width="85" height="26" rx="13" fill="#0d1117" stroke="#58a6ff" stroke-opacity="0.55"/>
+<circle cx="50" cy="219.0" r="4" fill="#58a6ff"/>
+<text x="62" y="223.5" fill="#c9d1d9" font-size="13" font-family='"SFMono-Regular", Menlo, Consolas, "Liberation Mono", monospace'>Docker</text>
+<rect x="129" y="206" width="148" height="26" rx="13" fill="#0d1117" stroke="#58a6ff" stroke-opacity="0.55"/>
+<circle cx="143" cy="219.0" r="4" fill="#58a6ff"/>
+<text x="155" y="223.5" fill="#c9d1d9" font-size="13" font-family='"SFMono-Regular", Menlo, Consolas, "Liberation Mono", monospace'>Docker Compose</text>
+<rect x="36" y="240" width="219" height="26" rx="13" fill="#0d1117" stroke="#58a6ff" stroke-opacity="0.55"/>
+<circle cx="50" cy="253.0" r="3.5" fill="none" stroke="#58a6ff" stroke-width="1.5"/>
+<text x="62" y="257.5" fill="#c9d1d9" font-size="13" font-family='"SFMono-Regular", Menlo, Consolas, "Liberation Mono", monospace'>Open Telekom Cloud (S3)</text>
+<rect x="418" y="64" width="382" height="152" rx="10" fill="#161b22" stroke="#30363d"/>
+<rect x="418" y="74" width="4" height="22" rx="2" fill="#f0883e"/>
+<text x="436" y="90" fill="#e6edf3" font-size="15" font-weight="600" font-family="system-ui,sans-serif">Observability</text>
+<rect x="434" y="104" width="117" height="26" rx="13" fill="#0d1117" stroke="#f0883e" stroke-opacity="0.55"/>
+<circle cx="448" cy="117.0" r="4" fill="#f0883e"/>
+<text x="460" y="121.5" fill="#c9d1d9" font-size="13" font-family='"SFMono-Regular", Menlo, Consolas, "Liberation Mono", monospace'>Prometheus</text>
+<rect x="559" y="104" width="93" height="26" rx="13" fill="#0d1117" stroke="#f0883e" stroke-opacity="0.55"/>
+<circle cx="573" cy="117.0" r="4" fill="#f0883e"/>
+<text x="585" y="121.5" fill="#c9d1d9" font-size="13" font-family='"SFMono-Regular", Menlo, Consolas, "Liberation Mono", monospace'>Grafana</text>
+<rect x="660" y="104" width="69" height="26" rx="13" fill="#0d1117" stroke="#f0883e" stroke-opacity="0.55"/>
+<circle cx="674" cy="117.0" r="4" fill="#f0883e"/>
+<text x="686" y="121.5" fill="#c9d1d9" font-size="13" font-family='"SFMono-Regular", Menlo, Consolas, "Liberation Mono", monospace'>Loki</text>
+<rect x="434" y="138" width="132" height="26" rx="13" fill="#0d1117" stroke="#f0883e" stroke-opacity="0.55"/>
+<circle cx="448" cy="151.0" r="4" fill="#f0883e"/>
+<text x="460" y="155.5" fill="#c9d1d9" font-size="13" font-family='"SFMono-Regular", Menlo, Consolas, "Liberation Mono", monospace'>Alertmanager</text>
+<rect x="574" y="138" width="93" height="26" rx="13" fill="#0d1117" stroke="#f0883e" stroke-opacity="0.55"/>
+<circle cx="588" cy="151.0" r="4" fill="#f0883e"/>
+<text x="600" y="155.5" fill="#c9d1d9" font-size="13" font-family='"SFMono-Regular", Menlo, Consolas, "Liberation Mono", monospace'>OpenNMS</text>
+<rect x="434" y="172" width="211" height="26" rx="13" fill="#0d1117" stroke="#f0883e" stroke-opacity="0.55"/>
+<circle cx="448" cy="185.0" r="3.5" fill="none" stroke="#f0883e" stroke-width="1.5"/>
+<text x="460" y="189.5" fill="#c9d1d9" font-size="13" font-family='"SFMono-Regular", Menlo, Consolas, "Liberation Mono", monospace'>Anomaly detection (ML)</text>
+<rect x="418" y="232" width="382" height="220" rx="10" fill="#161b22" stroke="#30363d"/>
+<rect x="418" y="242" width="4" height="22" rx="2" fill="#3fb950"/>
+<text x="436" y="258" fill="#e6edf3" font-size="15" font-weight="600" font-family="system-ui,sans-serif">CI/CD &amp; Security</text>
+<rect x="434" y="272" width="93" height="26" rx="13" fill="#0d1117" stroke="#3fb950" stroke-opacity="0.55"/>
+<circle cx="448" cy="285.0" r="4" fill="#3fb950"/>
+<text x="460" y="289.5" fill="#c9d1d9" font-size="13" font-family='"SFMono-Regular", Menlo, Consolas, "Liberation Mono", monospace'>Jenkins</text>
+<rect x="535" y="272" width="85" height="26" rx="13" fill="#0d1117" stroke="#3fb950" stroke-opacity="0.55"/>
+<circle cx="549" cy="285.0" r="4" fill="#3fb950"/>
+<text x="561" y="289.5" fill="#c9d1d9" font-size="13" font-family='"SFMono-Regular", Menlo, Consolas, "Liberation Mono", monospace'>GitLab</text>
+<rect x="628" y="272" width="61" height="26" rx="13" fill="#0d1117" stroke="#3fb950" stroke-opacity="0.55"/>
+<circle cx="642" cy="285.0" r="4" fill="#3fb950"/>
+<text x="654" y="289.5" fill="#c9d1d9" font-size="13" font-family='"SFMono-Regular", Menlo, Consolas, "Liberation Mono", monospace'>Git</text>
+<rect x="434" y="306" width="164" height="26" rx="13" fill="#0d1117" stroke="#3fb950" stroke-opacity="0.55"/>
+<circle cx="448" cy="319.0" r="4" fill="#3fb950"/>
+<text x="460" y="323.5" fill="#c9d1d9" font-size="13" font-family='"SFMono-Regular", Menlo, Consolas, "Liberation Mono", monospace'>Dependency scans</text>
+<rect x="434" y="340" width="180" height="26" rx="13" fill="#0d1117" stroke="#3fb950" stroke-opacity="0.55"/>
+<circle cx="448" cy="353.0" r="4" fill="#3fb950"/>
+<text x="460" y="357.5" fill="#c9d1d9" font-size="13" font-family='"SFMono-Regular", Menlo, Consolas, "Liberation Mono", monospace'>Supply-chain gates</text>
+<rect x="434" y="374" width="180" height="26" rx="13" fill="#0d1117" stroke="#3fb950" stroke-opacity="0.55"/>
+<circle cx="448" cy="387.0" r="4" fill="#3fb950"/>
+<text x="460" y="391.5" fill="#c9d1d9" font-size="13" font-family='"SFMono-Regular", Menlo, Consolas, "Liberation Mono", monospace'>TLS / certificates</text>
+<rect x="434" y="408" width="164" height="26" rx="13" fill="#0d1117" stroke="#3fb950" stroke-opacity="0.55"/>
+<circle cx="448" cy="421.0" r="4" fill="#3fb950"/>
+<text x="460" y="425.5" fill="#c9d1d9" font-size="13" font-family='"SFMono-Regular", Menlo, Consolas, "Liberation Mono", monospace'>Network policies</text>
+<rect x="606" y="408" width="172" height="26" rx="13" fill="#0d1117" stroke="#3fb950" stroke-opacity="0.55"/>
+<circle cx="620" cy="421.0" r="4" fill="#3fb950"/>
+<text x="632" y="425.5" fill="#c9d1d9" font-size="13" font-family='"SFMono-Regular", Menlo, Consolas, "Liberation Mono", monospace'>VLANs &amp; firewalls</text>
+<rect x="20" y="300" width="382" height="152" rx="10" fill="#161b22" stroke="#30363d"/>
+<rect x="20" y="310" width="4" height="22" rx="2" fill="#d2a8ff"/>
+<text x="38" y="326" fill="#e6edf3" font-size="15" font-weight="600" font-family="system-ui,sans-serif">Backend &amp; Automation</text>
+<rect x="36" y="340" width="85" height="26" rx="13" fill="#0d1117" stroke="#d2a8ff" stroke-opacity="0.55"/>
+<circle cx="50" cy="353.0" r="4" fill="#d2a8ff"/>
+<text x="62" y="357.5" fill="#c9d1d9" font-size="13" font-family='"SFMono-Regular", Menlo, Consolas, "Liberation Mono", monospace'>Python</text>
+<rect x="129" y="340" width="93" height="26" rx="13" fill="#0d1117" stroke="#d2a8ff" stroke-opacity="0.55"/>
+<circle cx="143" cy="353.0" r="4" fill="#d2a8ff"/>
+<text x="155" y="357.5" fill="#c9d1d9" font-size="13" font-family='"SFMono-Regular", Menlo, Consolas, "Liberation Mono", monospace'>FastAPI</text>
+<rect x="230" y="340" width="69" height="26" rx="13" fill="#0d1117" stroke="#d2a8ff" stroke-opacity="0.55"/>
+<circle cx="244" cy="353.0" r="4" fill="#d2a8ff"/>
+<text x="256" y="357.5" fill="#c9d1d9" font-size="13" font-family='"SFMono-Regular", Menlo, Consolas, "Liberation Mono", monospace'>Bash</text>
+<rect x="36" y="374" width="117" height="26" rx="13" fill="#0d1117" stroke="#d2a8ff" stroke-opacity="0.55"/>
+<circle cx="50" cy="387.0" r="4" fill="#d2a8ff"/>
+<text x="62" y="391.5" fill="#c9d1d9" font-size="13" font-family='"SFMono-Regular", Menlo, Consolas, "Liberation Mono", monospace'>PowerShell</text>
+<rect x="161" y="374" width="69" height="26" rx="13" fill="#0d1117" stroke="#d2a8ff" stroke-opacity="0.55"/>
+<circle cx="175" cy="387.0" r="4" fill="#d2a8ff"/>
+<text x="187" y="391.5" fill="#c9d1d9" font-size="13" font-family='"SFMono-Regular", Menlo, Consolas, "Liberation Mono", monospace'>YAML</text>
+<rect x="238" y="374" width="109" height="26" rx="13" fill="#0d1117" stroke="#d2a8ff" stroke-opacity="0.55"/>
+<circle cx="252" cy="387.0" r="4" fill="#d2a8ff"/>
+<text x="264" y="391.5" fill="#c9d1d9" font-size="13" font-family='"SFMono-Regular", Menlo, Consolas, "Liberation Mono", monospace'>AI agents</text>
+<rect x="36" y="408" width="61" height="26" rx="13" fill="#0d1117" stroke="#d2a8ff" stroke-opacity="0.55"/>
+<circle cx="50" cy="421.0" r="3.5" fill="none" stroke="#d2a8ff" stroke-width="1.5"/>
+<text x="62" y="425.5" fill="#c9d1d9" font-size="13" font-family='"SFMono-Regular", Menlo, Consolas, "Liberation Mono", monospace'>MCP</text>
+<rect x="20" y="468" width="382" height="118" rx="10" fill="#161b22" stroke="#30363d"/>
+<rect x="20" y="478" width="4" height="22" rx="2" fill="#ff7b72"/>
+<text x="38" y="494" fill="#e6edf3" font-size="15" font-weight="600" font-family="system-ui,sans-serif">Frontend</text>
+<rect x="36" y="508" width="117" height="26" rx="13" fill="#0d1117" stroke="#ff7b72" stroke-opacity="0.55"/>
+<circle cx="50" cy="521.0" r="4" fill="#ff7b72"/>
+<text x="62" y="525.5" fill="#c9d1d9" font-size="13" font-family='"SFMono-Regular", Menlo, Consolas, "Liberation Mono", monospace'>TypeScript</text>
+<rect x="161" y="508" width="77" height="26" rx="13" fill="#0d1117" stroke="#ff7b72" stroke-opacity="0.55"/>
+<circle cx="175" cy="521.0" r="4" fill="#ff7b72"/>
+<text x="187" y="525.5" fill="#c9d1d9" font-size="13" font-family='"SFMono-Regular", Menlo, Consolas, "Liberation Mono", monospace'>React</text>
+<rect x="246" y="508" width="132" height="26" rx="13" fill="#0d1117" stroke="#ff7b72" stroke-opacity="0.55"/>
+<circle cx="260" cy="521.0" r="4" fill="#ff7b72"/>
+<text x="272" y="525.5" fill="#c9d1d9" font-size="13" font-family='"SFMono-Regular", Menlo, Consolas, "Liberation Mono", monospace'>Tailwind CSS</text>
+<rect x="36" y="542" width="109" height="26" rx="13" fill="#0d1117" stroke="#ff7b72" stroke-opacity="0.55"/>
+<circle cx="50" cy="555.0" r="4" fill="#ff7b72"/>
+<text x="62" y="559.5" fill="#c9d1d9" font-size="13" font-family='"SFMono-Regular", Menlo, Consolas, "Liberation Mono", monospace'>shadcn/ui</text>
+<rect x="153" y="542" width="69" height="26" rx="13" fill="#0d1117" stroke="#ff7b72" stroke-opacity="0.55"/>
+<circle cx="167" cy="555.0" r="4" fill="#ff7b72"/>
+<text x="179" y="559.5" fill="#c9d1d9" font-size="13" font-family='"SFMono-Regular", Menlo, Consolas, "Liberation Mono", monospace'>Vite</text>
+<rect x="230" y="542" width="140" height="26" rx="13" fill="#0d1117" stroke="#ff7b72" stroke-opacity="0.55"/>
+<circle cx="244" cy="555.0" r="3.5" fill="none" stroke="#ff7b72" stroke-width="1.5"/>
+<text x="256" y="559.5" fill="#c9d1d9" font-size="13" font-family='"SFMono-Regular", Menlo, Consolas, "Liberation Mono", monospace'>Framer Motion</text>
+<rect x="418" y="468" width="382" height="118" rx="10" fill="#161b22" stroke="#30363d"/>
+<rect x="418" y="478" width="4" height="22" rx="2" fill="#39c5cf"/>
+<text x="436" y="494" fill="#e6edf3" font-size="15" font-weight="600" font-family="system-ui,sans-serif">Data, Docs &amp; Decisions</text>
+<rect x="434" y="508" width="61" height="26" rx="13" fill="#0d1117" stroke="#39c5cf" stroke-opacity="0.55"/>
+<circle cx="448" cy="521.0" r="4" fill="#39c5cf"/>
+<text x="460" y="525.5" fill="#c9d1d9" font-size="13" font-family='"SFMono-Regular", Menlo, Consolas, "Liberation Mono", monospace'>SQL</text>
+<rect x="503" y="508" width="85" height="26" rx="13" fill="#0d1117" stroke="#39c5cf" stroke-opacity="0.55"/>
+<circle cx="517" cy="521.0" r="4" fill="#39c5cf"/>
+<text x="529" y="525.5" fill="#c9d1d9" font-size="13" font-family='"SFMono-Regular", Menlo, Consolas, "Liberation Mono", monospace'>Prisma</text>
+<rect x="596" y="508" width="69" height="26" rx="13" fill="#0d1117" stroke="#39c5cf" stroke-opacity="0.55"/>
+<circle cx="610" cy="521.0" r="4" fill="#39c5cf"/>
+<text x="622" y="525.5" fill="#c9d1d9" font-size="13" font-family='"SFMono-Regular", Menlo, Consolas, "Liberation Mono", monospace'>ADRs</text>
+<rect x="673" y="508" width="77" height="26" rx="13" fill="#0d1117" stroke="#39c5cf" stroke-opacity="0.55"/>
+<circle cx="687" cy="521.0" r="4" fill="#39c5cf"/>
+<text x="699" y="525.5" fill="#c9d1d9" font-size="13" font-family='"SFMono-Regular", Menlo, Consolas, "Liberation Mono", monospace'>LaTeX</text>
+<rect x="434" y="542" width="101" height="26" rx="13" fill="#0d1117" stroke="#39c5cf" stroke-opacity="0.55"/>
+<circle cx="448" cy="555.0" r="4" fill="#39c5cf"/>
+<text x="460" y="559.5" fill="#c9d1d9" font-size="13" font-family='"SFMono-Regular", Menlo, Consolas, "Liberation Mono", monospace'>Markdown</text>
+<rect x="543" y="542" width="93" height="26" rx="13" fill="#0d1117" stroke="#39c5cf" stroke-opacity="0.55"/>
+<circle cx="557" cy="555.0" r="4" fill="#39c5cf"/>
+<text x="569" y="559.5" fill="#c9d1d9" font-size="13" font-family='"SFMono-Regular", Menlo, Consolas, "Liberation Mono", monospace'>Mermaid</text>
+<rect x="20" y="602" width="382" height="152" rx="10" fill="#161b22" stroke="#30363d"/>
+<rect x="20" y="612" width="4" height="22" rx="2" fill="#8b949e"/>
+<text x="38" y="628" fill="#e6edf3" font-size="15" font-weight="600" font-family="system-ui,sans-serif">Systems &amp; IT-Ops</text>
+<rect x="36" y="642" width="211" height="26" rx="13" fill="#0d1117" stroke="#8b949e" stroke-opacity="0.55"/>
+<circle cx="50" cy="655.0" r="4" fill="#8b949e"/>
+<text x="62" y="659.5" fill="#c9d1d9" font-size="13" font-family='"SFMono-Regular", Menlo, Consolas, "Liberation Mono", monospace'>Linux (Debian, CentOS)</text>
+<rect x="255" y="642" width="93" height="26" rx="13" fill="#0d1117" stroke="#8b949e" stroke-opacity="0.55"/>
+<circle cx="269" cy="655.0" r="4" fill="#8b949e"/>
+<text x="281" y="659.5" fill="#c9d1d9" font-size="13" font-family='"SFMono-Regular", Menlo, Consolas, "Liberation Mono", monospace'>Windows</text>
+<rect x="36" y="676" width="164" height="26" rx="13" fill="#0d1117" stroke="#8b949e" stroke-opacity="0.55"/>
+<circle cx="50" cy="689.0" r="4" fill="#8b949e"/>
+<text x="62" y="693.5" fill="#c9d1d9" font-size="13" font-family='"SFMono-Regular", Menlo, Consolas, "Liberation Mono", monospace'>Active Directory</text>
+<rect x="208" y="676" width="164" height="26" rx="13" fill="#0d1117" stroke="#8b949e" stroke-opacity="0.55"/>
+<circle cx="222" cy="689.0" r="4" fill="#8b949e"/>
+<text x="234" y="693.5" fill="#c9d1d9" font-size="13" font-family='"SFMono-Regular", Menlo, Consolas, "Liberation Mono", monospace'>Citrix XenServer</text>
+<rect x="36" y="710" width="117" height="26" rx="13" fill="#0d1117" stroke="#8b949e" stroke-opacity="0.55"/>
+<circle cx="50" cy="723.0" r="4" fill="#8b949e"/>
+<text x="62" y="727.5" fill="#c9d1d9" font-size="13" font-family='"SFMono-Regular", Menlo, Consolas, "Liberation Mono", monospace'>ServiceNow</text>
+</svg>

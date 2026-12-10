@@ -1,0 +1,90 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 820 412" width="820" height="412" role="img" aria-label="Terminal: whoami, languages, kubectl get skills">
+  <style>
+    .t { font-family: "SFMono-Regular", Menlo, Consolas, "Liberation Mono", monospace; font-size: 15px; }
+    .p { fill: #7ee787; }
+    .c { fill: #e6edf3; }
+    .o { fill: #8b949e; }
+    .h { fill: #58a6ff; }
+    .g { fill: #3fb950; }
+    .a { fill: #d2a8ff; }
+    .y { fill: #f0883e; }
+    .line { opacity: 0; animation: show 0.01s linear forwards; }
+    @keyframes show { to { opacity: 1; } }
+    .cursor { animation: blink 1s steps(1) infinite; }
+    @keyframes blink { 50% { opacity: 0; } }
+    @media (prefers-reduced-motion: reduce) {
+      .line { opacity: 1; animation: none; }
+      .cursor { animation: none; }
+    }
+  </style>
+
+  <rect x="1" y="1" width="818" height="410" rx="12" fill="#0d1117" stroke="#30363d"/>
+  <path d="M1 13a12 12 0 0 1 12-12h794a12 12 0 0 1 12 12v26H1z" fill="#161b22"/>
+  <circle cx="24" cy="20" r="6" fill="#ff5f56"/>
+  <circle cx="44" cy="20" r="6" fill="#ffbd2e"/>
+  <circle cx="64" cy="20" r="6" fill="#27c93f"/>
+  <text class="t o" x="410" y="25" text-anchor="middle" style="font-size:13px">daniel@platform: ~</text>
+
+  <!-- whoami -->
+  <g class="line" style="animation-delay:0.3s">
+    <text class="t" x="24" y="68"><tspan class="p">daniel@platform</tspan><tspan class="c">:</tspan><tspan class="h">~</tspan><tspan class="c">$ whoami</tspan></text>
+  </g>
+  <g class="line" style="animation-delay:1s">
+    <text class="t c" x="24" y="92">Daniel Favour <tspan class="o">·</tspan> Junior DevOps Engineer <tspan class="o">·</tspan> Platform, Security &amp; Software</text>
+  </g>
+
+  <!-- languages -->
+  <g class="line" style="animation-delay:1.7s">
+    <text class="t" x="24" y="128"><tspan class="p">daniel@platform</tspan><tspan class="c">:</tspan><tspan class="h">~</tspan><tspan class="c">$ cat languages.txt</tspan></text>
+  </g>
+  <g class="line" style="animation-delay:2.4s">
+    <text class="t a" x="24" y="152">human</text>
+    <text class="t c" x="100" y="152">fr (native) · de (C1) · en (B2)</text>
+    <text class="t a" x="24" y="172">code</text>
+    <text class="t c" x="100" y="172">python · typescript · bash · powershell · yaml · hcl</text>
+  </g>
+
+  <!-- kubectl -->
+  <g class="line" style="animation-delay:3.1s">
+    <text class="t" x="24" y="208"><tspan class="p">daniel@platform</tspan><tspan class="c">:</tspan><tspan class="h">~</tspan><tspan class="c">$ kubectl get skills</tspan></text>
+  </g>
+  <g class="line" style="animation-delay:3.8s">
+    <text class="t h" x="24" y="232">NAME</text>
+    <text class="t h" x="200" y="232">STATUS</text>
+    <text class="t h" x="300" y="232">FOCUS</text>
+  </g>
+  <g class="line" style="animation-delay:4.1s">
+    <text class="t c" x="24" y="254">platform</text>
+    <text class="t g" x="200" y="254">Running</text>
+    <text class="t o" x="300" y="254">kubernetes · talos · cilium · helm · terraform</text>
+  </g>
+  <g class="line" style="animation-delay:4.4s">
+    <text class="t c" x="24" y="274">observability</text>
+    <text class="t g" x="200" y="274">Running</text>
+    <text class="t o" x="300" y="274">prometheus · grafana · loki · alertmanager</text>
+  </g>
+  <g class="line" style="animation-delay:4.7s">
+    <text class="t c" x="24" y="294">secure-cicd</text>
+    <text class="t g" x="200" y="294">Running</text>
+    <text class="t o" x="300" y="294">jenkins · scans · supply-chain gates</text>
+  </g>
+  <g class="line" style="animation-delay:5s">
+    <text class="t c" x="24" y="314">backend</text>
+    <text class="t g" x="200" y="314">Running</text>
+    <text class="t o" x="300" y="314">python · fastapi · bash · sql · prisma</text>
+  </g>
+  <g class="line" style="animation-delay:5.3s">
+    <text class="t c" x="24" y="334">frontend</text>
+    <text class="t g" x="200" y="334">Running</text>
+    <text class="t o" x="300" y="334">typescript · react · tailwind · vite</text>
+  </g>
+  <g class="line" style="animation-delay:5.6s">
+    <text class="t c" x="24" y="354">ai-agents</text>
+    <text class="t y" x="200" y="354">Learning</text>
+    <text class="t o" x="300" y="354">claude code · mcp · review &amp; research agents</text>
+  </g>
+
+  <g class="line" style="animation-delay:6.4s">
+    <text class="t" x="24" y="390"><tspan class="p">daniel@platform</tspan><tspan class="c">:</tspan><tspan class="h">~</tspan><tspan class="c">$ </tspan><tspan class="cursor c">█</tspan></text>
+  </g>
+</svg>
